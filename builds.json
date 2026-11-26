@@ -28,19 +28,19 @@
       "title": "Next Round",
       "summary": "A bar crawl planner. The organiser plans the route ahead, and on the night guests follow a live countdown to the next bar through a link, no app needed.",
       "problem": "Bar tours fall apart over a group chat: nobody knows where the group is heading next or when. I wanted one shared plan everyone can see.",
-      "approach": "Worked out the scope, look and feel with Claude first, then vibe-coded it with Claude Code. Kept v1 small on purpose: bars typed by name with a time slot and a recommended drink, the plan fixed once shared, and a live view with a countdown. Skipped market research and user stories to ship in hours, not days.",
-      "wrong": "",
-      "time": "",
-      "lesson": "",
+      "approach": "Worked out the scope with Claude and built a mini design system with it first, then vibe-coded the app with Claude Code. Kept v1 small on purpose: bars typed by name with a time slot and a recommended drink, the plan fixed once shared, and a live view with a countdown.",
+      "wrong": "Claude got very lost trying to build drag and drop for rearranging bars, a feature I didn't need yet. I pulled it back to an MVP: if the order is wrong, delete the bar and add it again. That was enough for v1.",
+      "time": "6 hours over 3 evenings",
+      "lesson": "Build a mini design system with Claude before starting the implementation. It made building the app much faster, and I had to correct almost nothing about the look and feel later.",
       "tools": [
         "Claude",
         "Claude Code"
       ],
       "links": [],
       "media": {
-        "src": "",
+        "src": "media/week-01.mp4",
         "shape": "phone",
-        "alt": "Next Round live view counting down to the next bar"
+        "alt": "Live view: the current bar and its drink, a countdown to the next round, and the route for the whole night"
       }
     }
   ],

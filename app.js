@@ -90,6 +90,9 @@
       + '</article>';
   }).join("");
 
+  // Videos inserted via innerHTML don't always autoplay: force muted playback.
+  document.querySelectorAll("#log video").forEach(v => { v.muted = true; v.play().catch(() => {}); });
+
   document.getElementById("backlog").innerHTML = backlog.length === 0 ? '<li class="none">Nothing queued yet. Next week\'s idea goes here.</li>' : backlog.map(b => '<li><b>' + esc(b.title) + '</b>' + esc(b.note) + '</li>').join("");
   document.getElementById("rules").innerHTML = rules.map(r => '<li>' + esc(r) + '</li>').join("");
 })();
