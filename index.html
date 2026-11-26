@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>52 Builds</title>
+<meta name="description" content="One small thing built with AI every week, for a year. A public log of every build: the problem, how it was built, where the AI went wrong, and what I learned.">
+<meta property="og:title" content="52 Builds">
+<meta property="og:description" content="One small thing built with AI every week, for a year.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f6d6e0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600&family=Merriweather:wght@400&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>52 Builds</h1>
+        <p>One small thing built with AI every week, for a year. Here’s the log.</p>
+      </div>
+      <div class="stats" aria-live="polite">
+        <div class="stat"><b id="sShipped">0</b><span>builds shipped</span></div>
+        <div class="stat"><b id="sStreak">0</b><span id="sStreakL">week streak</span></div>
+        <div class="stat"><b id="sDue">–</b><span id="sDueL">until this week ships</span></div>
+      </div>
+    </div>
+
+    <div class="tc" role="region" aria-label="Weekly time card">
+      <div class="today" id="today"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band" aria-labelledby="logH">
+    <div class="wrap">
+      <h2 id="logH">Every build, newest first:</h2>
+      <div id="log"></div>
+    </div>
+  </section>
+
+  <section class="band panel">
+    <div class="wrap two">
+      <div>
+        <h2>Up next</h2>
+        <ul class="list" id="backlog"></ul>
+      </div>
+      <div>
+        <h2>House rules</h2>
+        <ol class="rules" id="rules"></ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <div class="wrap">Built with Claude. Updated every Sunday.</div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

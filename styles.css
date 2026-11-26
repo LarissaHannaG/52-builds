@@ -1,0 +1,84 @@
+/* VOICE: friendly workshop handbook: warm, clear, a little hand-drawn.
+   IDEA: a stamp card you fill in week by week, like a printed workbook page.
+   PICTURE: the 52-slot card, four quarter rows of 13 weeks; shipped weeks turn into solid black dots of ink.
+   COLOUR and TYPE: flat blush pink, near-black ink, white line accents; Inter Tight black titles, Merriweather intro, Inter body.
+   LAYOUT: hero with title, intro and three live stats, then the card; short rule + heading per section. */
+:root{color-scheme:light;
+  --bg:#f6d6e0;--ink:#161616;--muted:#5b474e;--white:#ffffff;
+  --soft:#c49aaa;--panel:#f0c8d5;--line:#161616}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+h1,h2,h3,.wk,.stat b,.slot .n,.q,.slot .j{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
+h1,h2,h3{line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(44px,7vw,52px);font-weight:900;display:flex;align-items:center;gap:14px}
+h2{font-size:28px;font-weight:700;margin-bottom:24px}
+h3{font-size:28px;font-weight:800}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+
+.top{display:grid;gap:28px;margin-bottom:36px}
+.top p{margin:12px 0 0;font:400 17px/1.5 Merriweather,Georgia,serif}
+.stats{display:flex;flex-wrap:wrap;gap:16px 64px}
+.stat{min-width:0}
+.stat b{display:block;font-size:clamp(48px,7vw,72px);font-weight:900;line-height:1;white-space:nowrap}
+.stat span{font-size:15px;color:var(--muted)}
+
+.tc{}
+.today{font-weight:600;font-size:15px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:8px}
+.slot{position:relative;aspect-ratio:1/1.1;border:1.5px solid var(--ink);border-radius:10px;background:var(--white);color:var(--ink);
+  font:inherit;padding:5px 7px;text-align:start;display:flex;flex-direction:column;justify-content:space-between;cursor:default;min-height:44px}
+.slot .n{font-size:17px;font-weight:800;line-height:1}
+.slot .d{font-size:13px;line-height:1;white-space:nowrap;color:var(--muted)}
+.slot.future{border-color:var(--soft);background:var(--bg);color:var(--muted)}
+.slot.missed::after{content:"";position:absolute;inset:22% 22%;background:linear-gradient(45deg,transparent 46%,var(--ink) 46% 54%,transparent 54%)}
+.slot.now{border-style:dashed;border-width:2px;background:var(--white)}
+.slot.has{cursor:pointer}
+.slot.done{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.slot.done .d{color:var(--white)}
+.slot .j{position:absolute;inset:0;display:grid;place-items:center;font-size:28px;font-weight:900}
+@media (prefers-reduced-motion:no-preference){.slot.now{animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{50%{box-shadow:0 0 0 5px var(--white)}}}
+@media(max-width:900px){.slot .d{display:none}}
+@media(max-width:600px){.grid{grid-template-columns:repeat(7,minmax(0,1fr))}.stat{flex:1 1 40%}}
+
+.entry{display:grid;grid-template-columns:150px minmax(0,1fr);grid-template-areas:"side body";gap:20px 48px;padding:44px 0;border-top:1.5px solid var(--ink)}
+.entry:last-child{border-bottom:1.5px solid var(--ink)}
+.side{grid-area:side;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.body{grid-area:body}
+.media{margin:0 0 32px}
+.wk{font-size:clamp(52px,8vw,80px);font-weight:900;line-height:.8}
+.chip{display:inline-block;padding:3px 12px;border-radius:99px;font-size:13px;font-weight:600;border:1.5px solid var(--ink);background:var(--white)}
+.chip.ship{background:var(--ink);color:var(--white)}
+.meta{color:var(--muted);font-size:14px}
+.body h3{margin-top:-2px}
+.sum{font:400 18px/1.55 Merriweather,Georgia,serif;margin:12px 0 28px;max-width:60ch}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin:0}
+.fields .full{grid-column:1/-1}
+.fields dt{font-weight:600;font-size:13px;color:var(--muted);margin-bottom:4px}
+.fields dd{margin:0;max-width:60ch}
+.fields .empty{color:var(--muted);font-style:italic}
+.foot{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;font-size:15px}
+.foot span{color:var(--muted)}
+.foot a{font-weight:600}
+.frame{position:relative;overflow:hidden;border:1.5px solid var(--ink);background:var(--panel)}
+.frame.phone{aspect-ratio:9/19.5;border-radius:30px;border-width:6px;width:100%;max-width:220px}
+.frame.wide{aspect-ratio:16/10;border-radius:14px;width:100%;max-width:640px}
+.frame img,.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.frame.empty{border-style:dashed;border-width:1.5px;display:grid;place-items:center;text-align:center;padding:16px;color:var(--muted);font-size:14px}
+.cap{font-size:13px;color:var(--muted);margin-top:8px}
+.intro{margin:0 0 8px;max-width:60ch}
+@media(max-width:700px){.entry{grid-template-columns:1fr;grid-template-areas:"side" "body";gap:16px}.side{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 12px}.wk{font-size:52px;margin-right:4px}.fields{grid-template-columns:1fr}}
+
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.panel{background:var(--panel)}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.list li{background:var(--white);border:1.5px solid var(--ink);border-radius:14px;padding:16px 18px}
+.list b{display:block;font-weight:600;font-size:17px}
+.list .none{background:transparent;border-style:dashed;color:var(--muted)}
+ol.rules{margin:0;padding-left:1.4em;display:grid;gap:10px;font-size:17px}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+footer{font-size:14px;color:var(--muted)}

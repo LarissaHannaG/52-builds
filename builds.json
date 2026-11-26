@@ -1,0 +1,54 @@
+{
+  "start": "2026-11-16",
+  "_media_help": "media: { src: 'media/file.mp4' (or .gif/.webp), shape: 'phone' | 'wide', alt: 'what the clip shows' }. Leave src empty for a placeholder.",
+  "builds": [
+    {
+      "week": 2,
+      "status": "wip",
+      "title": "This build log",
+      "summary": "A home for the challenge: a 52-week stamp grid, a streak counter and a log entry per build.",
+      "problem": "I'm building one small thing with AI every week. I needed one place to show the work and keep myself honest about the streak.",
+      "approach": "Planned the structure in chat with Claude: entry template, streak counter, a grid with 52 slots. Claude generated the first version, then I art-directed it round by round towards a calm, minimal look.",
+      "wrong": "",
+      "time": "",
+      "lesson": "",
+      "tools": [
+        "Claude"
+      ],
+      "links": [],
+      "media": {
+        "src": "",
+        "shape": "wide",
+        "alt": "Scrolling through the build log"
+      }
+    },
+    {
+      "week": 1,
+      "status": "shipped",
+      "title": "Next Round",
+      "summary": "A bar crawl planner. The organiser plans the route ahead, and on the night guests follow a live countdown to the next bar through a link, no app needed.",
+      "problem": "Bar tours fall apart over a group chat: nobody knows where the group is heading next or when. I wanted one shared plan everyone can see.",
+      "approach": "Worked out the scope, look and feel with Claude first, then vibe-coded it with Claude Code. Kept v1 small on purpose: bars typed by name with a time slot and a recommended drink, the plan fixed once shared, and a live view with a countdown. Skipped market research and user stories to ship in hours, not days.",
+      "wrong": "",
+      "time": "",
+      "lesson": "",
+      "tools": [
+        "Claude",
+        "Claude Code"
+      ],
+      "links": [],
+      "media": {
+        "src": "",
+        "shape": "phone",
+        "alt": "Next Round live view counting down to the next bar"
+      }
+    }
+  ],
+  "backlog": [],
+  "rules": [
+    "Pick the idea on Monday, ship by Sunday.",
+    "Timebox each build to 3–5 hours.",
+    "Unpolished counts as done.",
+    "One joker week per quarter, no more."
+  ]
+}
