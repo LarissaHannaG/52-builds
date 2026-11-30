@@ -4,14 +4,14 @@
   "builds": [
     {
       "week": 2,
-      "status": "wip",
+      "status": "shipped",
       "title": "This build log",
       "summary": "A home for the challenge: a 52-week stamp grid, a streak counter and a log entry per build.",
       "problem": "I'm building one small thing with AI every week. I needed one place to show the work and keep myself honest about the streak.",
-      "approach": "Planned the structure in chat with Claude: entry template, streak counter, a grid with 52 slots. Claude generated the first version, then I art-directed it round by round towards a calm, minimal look.",
-      "wrong": "",
-      "time": "",
-      "lesson": "",
+      "approach": "Planned the structure in chat with Claude: entry template, streak counter, a grid with 52 slots. Claude generated the first version, then I art-directed it round by round towards a calm, minimal look. I also learned how to build a Claude skill for logging each week.",
+      "wrong": "I didn't start with a strong design direction this time, so the first layout came out a bit unstructured and over the top. I had to steer it back and give it stronger guardrails.",
+      "time": "2 hours",
+      "lesson": "Start with a clear design direction and guardrails up front, instead of correcting the look afterwards.",
       "tools": [
         "Claude"
       ],
