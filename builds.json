@@ -46,6 +46,16 @@
   ],
   "backlog": [
     {
+      "title": "Chore generator",
+      "note": "Keeps track of the regular household chores and picks one for me to do each day.",
+      "platform": "iPhone"
+    },
+    {
+      "title": "Reading tracker",
+      "note": "A list of books I want to read, a log of what I've read, and stats on top. Later: share what I'm reading with friends.",
+      "platform": "iPhone"
+    },
+    {
       "title": "One-line journal",
       "platform": "iPhone",
       "note": "One sentence a day, and every Sunday an AI reflection on the week."
@@ -59,14 +69,6 @@
       "title": "Photo to design tokens",
       "platform": "Web",
       "note": "Drop in any image and get a palette, a type pairing and a ready-to-use token file."
-    },
-    {
-      "title": "Reading tracker",
-      "note": "A list of books I want to read, a log of what I've read, and stats on top. Later: share what I'm reading with friends."
-    },
-    {
-      "title": "Chore generator",
-      "note": "Keeps track of the regular household chores and picks one for me to do each day."
     }
   ],
   "rules": [
