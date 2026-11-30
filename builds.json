@@ -44,11 +44,36 @@
       }
     }
   ],
-  "backlog": [],
+  "backlog": [
+    {
+      "title": "One-line journal",
+      "platform": "iPhone",
+      "note": "One sentence a day, and every Sunday an AI reflection on the week."
+    },
+    {
+      "title": "Gift radar",
+      "platform": "iPhone",
+      "note": "Jot down things friends mention and get gift ideas before their birthdays."
+    },
+    {
+      "title": "Photo to design tokens",
+      "platform": "Web",
+      "note": "Drop in any image and get a palette, a type pairing and a ready-to-use token file."
+    },
+    {
+      "title": "Reading tracker",
+      "note": "A list of books I want to read, a log of what I've read, and stats on top. Later: share what I'm reading with friends."
+    },
+    {
+      "title": "Chore generator",
+      "note": "Keeps track of the regular household chores and picks one for me to do each day."
+    }
+  ],
   "rules": [
     "Pick the idea on Monday, ship by Sunday.",
     "Timebox each build to 3–5 hours.",
     "Unpolished counts as done.",
     "One joker week per quarter, no more."
-  ]
+  ],
+  "_backlog_help": "backlog: ideas in priority order. { title, note, platform?: 'Web' | 'iPhone' | 'Python' }. Remove an idea when its week starts."
 }
