@@ -3,6 +3,27 @@
   "_media_help": "media: { src: 'media/file.mp4' (or .gif/.webp), shape: 'phone' | 'wide', alt: 'what the clip shows' }. Leave src empty for a placeholder.",
   "builds": [
     {
+      "week": 3,
+      "status": "wip",
+      "title": "Daily Chore",
+      "summary": "An iPhone app that holds my recurring household chores, each with its own rhythm (weekly, monthly or quarterly), and picks one for me to do each day.",
+      "problem": "",
+      "approach": "",
+      "wrong": "",
+      "time": "",
+      "lesson": "",
+      "tools": [
+        "Claude Code",
+        "Expo"
+      ],
+      "links": [],
+      "media": {
+        "src": "",
+        "shape": "phone",
+        "alt": ""
+      }
+    },
+    {
       "week": 2,
       "status": "shipped",
       "title": "This build log",
@@ -45,11 +66,6 @@
     }
   ],
   "backlog": [
-    {
-      "title": "Chore generator",
-      "note": "Keeps track of the regular household chores and picks one for me to do each day.",
-      "platform": "iPhone"
-    },
     {
       "title": "Reading tracker",
       "note": "A list of books I want to read, a log of what I've read, and stats on top. Later: share what I'm reading with friends.",
