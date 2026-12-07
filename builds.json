@@ -4,23 +4,23 @@
   "builds": [
     {
       "week": 3,
-      "status": "wip",
+      "status": "shipped",
       "title": "Daily Chore",
       "summary": "An iPhone app that holds my recurring household chores, each with its own rhythm (weekly, monthly or quarterly), and picks one for me to do each day.",
-      "problem": "",
-      "approach": "",
-      "wrong": "",
-      "time": "",
-      "lesson": "",
+      "problem": "Household chores pile up and get overwhelming. I wanted an app that hands me just one chore a day, picked strategically, and keeps me motivated with a streak.",
+      "approach": "Built it with my new build-starter kit, which made the actual work much faster and easier.",
+      "wrong": "It didn't go wrong anywhere this time. Probably because it was a rather small project, and the build-starter, the skill and the context I'd created before already gave it pretty strong guardrails.",
+      "time": "Under 2 hours",
+      "lesson": "Start every new build with build-starter and the skill. It made this one much faster and easier.",
       "tools": [
         "Claude Code",
         "Expo"
       ],
       "links": [],
       "media": {
-        "src": "",
+        "src": "media/week-03.mp4",
         "shape": "phone",
-        "alt": ""
+        "alt": "Skipping through the day's chore suggestions with \"Not today\", then marking one done and starting a streak"
       }
     },
     {
