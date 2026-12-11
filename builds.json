@@ -3,6 +3,33 @@
   "_media_help": "media: { src: 'media/file.mp4' (or .gif/.webp), shape: 'phone' | 'wide', alt: 'what the clip shows' }. Leave src empty for a placeholder.",
   "builds": [
     {
+      "week": 4,
+      "status": "shipped",
+      "title": "Bookmarked",
+      "summary": "A reading app built around my book lists. Each list splits into to read and read, I mark the book I'm reading now, rate books when I finish them, and see what my friends are reading.",
+      "problem": "I wanted one place for the books I plan to read, am reading and have read, with simple stats. And I wanted real accounts, so friends can see what each other is reading.",
+      "approach": "Started with my build-starter kit. Shaped the scope and the look with Claude Code over several design rounds before landing on butter yellow and black, with striped rectangles as book covers instead of real covers. My first build with real accounts: Supabase for login and data. It's a web app on GitHub Pages that you can add to your phone's home screen like an app. Tested the full flow with two test accounts, then fixed things one by one.",
+      "wrong": "Marking a book as read left the \"reading now\" chip on it. I only noticed while recording the demo, and it got fixed in the app and in the database. A few times the AI also went ahead and implemented things while we were still planning, so I had to slow it down and make sure I approved new designs first.",
+      "time": "About 5 hours over 2 days",
+      "lesson": "It was surprisingly easy to build an app with real user accounts and a database. I want to explore that more in the next project.",
+      "tools": [
+        "Claude Code",
+        "Supabase",
+        "GitHub Pages"
+      ],
+      "links": [
+        {
+          "label": "Live demo",
+          "url": "https://larissahannag.github.io/bookmarked/"
+        }
+      ],
+      "media": {
+        "src": "media/week-04.mp4",
+        "shape": "phone",
+        "alt": "Opening bookmarked from the home screen, then finishing Project Hail Mary: rating it \"enjoyed it\", confirming the date and seeing it on the read list"
+      }
+    },
+    {
       "week": 3,
       "status": "shipped",
       "title": "Daily Chore",
@@ -66,11 +93,6 @@
     }
   ],
   "backlog": [
-    {
-      "title": "Reading tracker",
-      "note": "A list of books I want to read, a log of what I've read, and stats on top. Later: share what I'm reading with friends.",
-      "platform": "iPhone"
-    },
     {
       "title": "One-line journal",
       "platform": "iPhone",
